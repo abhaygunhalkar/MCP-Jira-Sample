@@ -1,0 +1,92 @@
+{
+  "epics": [
+    {
+      "epic_name": "Account Sync & Tier Management",
+      "epic_description": "Manage user account synchronization and tier levels with third-party loyalty providers.",
+      "user_stories": [
+        {
+          "story_title": "Sync User Accounts",
+          "story_description": "As a user, I want my account to be synchronized with loyalty providers so that my tier status is always up-to-date.",
+          "acceptance_criteria": [
+            "Account synchronization occurs automatically upon login.",
+            "Tier status is updated within 24 hours of change."
+          ]
+        }
+      ]
+    },
+    {
+      "epic_name": "Points Accrual & Ledger",
+      "epic_description": "Handle the accrual of loyalty points and maintain a ledger of transactions.",
+      "user_stories": [
+        {
+          "story_title": "Accrue Points on Purchase",
+          "story_description": "As a user, I want to accrue loyalty points on my purchases so that I can redeem them for rewards.",
+          "acceptance_criteria": [
+            "1 Loyalty Point is awarded for every $0.05 spent.",
+            "Points are added to the ledger immediately after purchase."
+          ]
+        },
+        {
+          "story_title": "Deduct Points on Refund",
+          "story_description": "As a user, I want points to be deducted automatically when I refund an item so that my points balance is accurate.",
+          "acceptance_criteria": [
+            "Points are deducted from the ledger immediately upon refund processing.",
+            "Users are notified of point deductions via email."
+          ]
+        }
+      ]
+    },
+    {
+      "epic_name": "Redemption & Checkout Integration",
+      "epic_description": "Integrate loyalty points redemption into the checkout process.",
+      "user_stories": [
+        {
+          "story_title": "Redeem Points at Checkout",
+          "story_description": "As a user, I want to redeem my loyalty points at checkout so that I can reduce my purchase cost.",
+          "acceptance_criteria": [
+            "Users can select the number of points to redeem during checkout.",
+            "Points redemption is reflected in the final purchase price."
+          ]
+        },
+        {
+          "story_title": "Restrict High-Value Redemptions",
+          "story_description": "As a user, I want to be restricted from redeeming points for high-value rewards unless my account is verified so that security is maintained.",
+          "acceptance_criteria": [
+            "Users with unverified accounts cannot redeem points for rewards over $100.",
+            "Verification status is checked in real-time during redemption."
+          ]
+        }
+      ]
+    },
+    {
+      "epic_name": "Administrative & Reporting",
+      "epic_description": "Provide administrative tools and reporting capabilities for managing loyalty points.",
+      "user_stories": [
+        {
+          "story_title": "Admin Point Adjustment Tool",
+          "story_description": "As an admin, I want a tool to manually adjust points so that customer service issues can be resolved efficiently.",
+          "acceptance_criteria": [
+            "Admins can credit or debit points with a mandatory reason code.",
+            "All adjustments are logged with a support ticket ID."
+          ]
+        },
+        {
+          "story_title": "Generate Liability Report",
+          "story_description": "As an admin, I want to generate a weekly liability report so that the total value of unredeemed points is tracked.",
+          "acceptance_criteria": [
+            "Report includes total unredeemed points and their equivalent value.",
+            "Report is generated automatically every Monday."
+          ]
+        },
+        {
+          "story_title": "Set Blackout Dates",
+          "story_description": "As an admin, I want to set blackout dates for point redemption so that system load is managed during peak times.",
+          "acceptance_criteria": [
+            "Admins can specify blackout dates through the admin interface.",
+            "Users are notified of blackout dates during the redemption process."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# OpenAI SDK for agent & LLM calls
+openai>=1.30.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# MCP (Model Context Protocol) client
+mcp>=1.0.0
+
+# PDF reading support (for FDD documents)
+pymupdf>=1.24.0
+
+# HTTP requests (for Jira REST API fallback)
+requests>=2.31.0

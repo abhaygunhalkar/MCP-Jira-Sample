@@ -1,0 +1,56 @@
+{
+  "epics": [
+    {
+      "epic_name": "Account Sync & Tier Management",
+      "epic_id": "ABC-101",
+      "stories": [
+        {
+          "story_title": "Sync User Accounts",
+          "story_id": "ABC-102"
+        }
+      ]
+    },
+    {
+      "epic_name": "Points Accrual & Ledger",
+      "epic_id": "ABC-101",
+      "stories": [
+        {
+          "story_title": "Accrue Points on Purchases",
+          "story_id": "ABC-102"
+        },
+        {
+          "story_title": "Deduct Points on Refunds",
+          "story_id": "ABC-102"
+        }
+      ]
+    },
+    {
+      "epic_name": "Redemption & Checkout Integration",
+      "epic_id": "ABC-101",
+      "stories": [
+        {
+          "story_title": "Redeem Points at Checkout",
+          "story_id": "ABC-102"
+        }
+      ]
+    },
+    {
+      "epic_name": "Administrative & Reporting Tools",
+      "epic_id": "ABC-101",
+      "stories": [
+        {
+          "story_title": "Point Adjustment Tool",
+          "story_id": "ABC-102"
+        },
+        {
+          "story_title": "Generate Liability Report",
+          "story_id": "ABC-102"
+        },
+        {
+          "story_title": "Set Blackout Dates",
+          "story_id": "ABC-102"
+        }
+      ]
+    }
+  ]
+}
